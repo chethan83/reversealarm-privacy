@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReverseAlarm — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #12142B;
+    --panel: #1B1E42;
+    --hairline: #33356A;
+    --text-high: #F5F3ED;
+    --text-mid: #B3B5D6;
+    --text-low: #7375A0;
+    --amber: #F2A65A;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text-mid);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  h1 {
+    color: var(--text-high);
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0 0 4px;
+  }
+  .updated {
+    color: var(--text-low);
+    font-size: 13px;
+    margin: 0 0 40px;
+  }
+  h2 {
+    color: var(--text-high);
+    font-size: 18px;
+    font-weight: 600;
+    margin: 40px 0 12px;
+  }
+  p, li { font-size: 15px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--hairline);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin: 24px 0;
+  }
+  .card p:first-child { margin-top: 0; }
+  .card p:last-child { margin-bottom: 0; }
+  a { color: var(--amber); }
+  code {
+    background: var(--panel);
+    border: 1px solid var(--hairline);
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>ReverseAlarm — Privacy Policy</h1>
+  <p class="updated">Last updated: August 20, 2026</p>
+
+  <div class="card">
+    <p><strong>The short version:</strong> ReverseAlarm reads your device calendar to calculate when you should start winding down for bed. Everything it calculates and stores stays on your phone. Nothing is uploaded anywhere, there's no account, no ads, and no analytics.</p>
+  </div>
+
+  <h2>What the app accesses</h2>
+  <ul>
+    <li><strong>Calendar events.</strong> With your permission, the app reads the start time of tomorrow's first calendar event from your device's local calendar store, so it can calculate a wind-down time. It does not read event titles, descriptions, locations, or attendees, and it never creates, edits, or deletes any calendar event.</li>
+    <li><strong>Notifications.</strong> The app schedules local notifications on your device (a wind-down reminder and an optional morning check-in). These are generated and delivered entirely on-device — no notification or push service is involved.</li>
+  </ul>
+
+  <h2>What the app stores</h2>
+  <p>Your settings (sleep duration, buffers, default wake time) and a local history of calculated bedtimes are stored only in the app's local storage on your device. This data is never transmitted off your device, uploaded to a server, or shared with any third party.</p>
+
+  <h2>What the app does <em>not</em> do</h2>
+  <ul>
+    <li>No user accounts or sign-in of any kind.</li>
+    <li>No cloud sync or backend server — the app has no server component.</li>
+    <li>No advertising or ad-tracking SDKs.</li>
+    <li>No analytics or usage-tracking SDKs.</li>
+    <li>No selling or sharing of any data with third parties.</li>
+  </ul>
+
+  <h2>Android permissions</h2>
+  <p>On Android, the app requests <code>READ_CALENDAR</code> and <code>WRITE_CALENDAR</code>. Only read access is actually used, as described above; the write permission is requested solely because the calendar plugin the app relies on requires both permissions to be granted together in order to function — the app itself never writes to your calendar. The app also requests exact-alarm and notification permissions, used only to schedule the local reminders described above.</p>
+
+  <h2>Data deletion</h2>
+  <p>Uninstalling the app removes all data it stored, since everything lives in the app's local storage and nowhere else. You can also revoke calendar or notification permissions at any time from your device's system settings.</p>
+
+  <h2>Children's privacy</h2>
+  <p>ReverseAlarm does not knowingly collect data from anyone, including children, since it does not collect or transmit data at all — everything stays on-device as described above.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted at this same URL with a revised "last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or the app can be sent to <a href="mailto:chethanks83@gmail.com">chethanks83@gmail.com</a>.</p>
+</main>
+</body>
+</html>
